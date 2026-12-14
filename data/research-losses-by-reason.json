@@ -1,0 +1,579 @@
+[
+{
+"id": 1,
+"subj": "biology",
+"score": 0.6,
+"lost_by_reason": {
+"wrong_claim": 4.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 3,
+"subj": "chemistry",
+"score": 0.0,
+"lost_by_reason": {
+"wrong_claim": 10.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 5,
+"subj": "chemistry",
+"score": 0.3,
+"lost_by_reason": {
+"not_specific": 6.0,
+"not_mentioned": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 7,
+"subj": "biology",
+"score": 0.7,
+"lost_by_reason": {
+"not_specific": 3.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 8,
+"subj": "physics",
+"score": 0.565,
+"lost_by_reason": {
+"wrong_claim": 1.5,
+"not_mentioned": 1.25,
+"not_specific": 1.6
+},
+"penalty_for_extra": false
+},
+{
+"id": 9,
+"subj": "physics",
+"score": 0.6,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_mentioned": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 15,
+"subj": "physics",
+"score": 0.3,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_mentioned": 2.0,
+"not_specific": 3.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 16,
+"subj": "biology",
+"score": 0.9,
+"lost_by_reason": {
+"not_specific": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 17,
+"subj": "chemistry",
+"score": 0.5,
+"lost_by_reason": {
+"wrong_claim": 3.5,
+"not_specific": 1.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 18,
+"subj": "chemistry",
+"score": 1.0,
+"lost_by_reason": {},
+"penalty_for_extra": false
+},
+{
+"id": 19,
+"subj": "physics",
+"score": 0.1775,
+"lost_by_reason": {
+"wrong_claim": 1.825,
+"not_mentioned": 4.225,
+"not_specific": 2.175
+},
+"penalty_for_extra": false
+},
+{
+"id": 22,
+"subj": "physics",
+"score": 0.2,
+"lost_by_reason": {
+"wrong_claim": 4.0,
+"not_mentioned": 3.0,
+"not_specific": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 24,
+"subj": "chemistry",
+"score": 0.8,
+"lost_by_reason": {
+"not_specific": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 26,
+"subj": "biology",
+"score": 0.76,
+"lost_by_reason": {
+"not_mentioned": 1.2,
+"not_specific": 1.2
+},
+"penalty_for_extra": false
+},
+{
+"id": 32,
+"subj": "biology",
+"score": 0.675,
+"lost_by_reason": {
+"not_specific": 2.25,
+"wrong_claim": 1.0
+},
+"penalty_for_extra": true
+},
+{
+"id": 34,
+"subj": "biology",
+"score": 0.3,
+"lost_by_reason": {
+"wrong_claim": 4.0,
+"not_specific": 2.0,
+"not_mentioned": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 37,
+"subj": "physics",
+"score": 0.225,
+"lost_by_reason": {
+"wrong_claim": 1.5,
+"not_mentioned": 1.75,
+"not_specific": 4.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 39,
+"subj": "chemistry",
+"score": 0.5,
+"lost_by_reason": {
+"wrong_claim": 4.0,
+"not_specific": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 41,
+"subj": "physics",
+"score": 0.0,
+"lost_by_reason": {
+"not_mentioned": 5.0,
+"not_specific": 4.0,
+"wrong_claim": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 43,
+"subj": "physics",
+"score": 0.3375,
+"lost_by_reason": {
+"not_specific": 1.75,
+"wrong_claim": 1.0,
+"not_mentioned": 3.75
+},
+"penalty_for_extra": false
+},
+{
+"id": 45,
+"subj": "chemistry",
+"score": 0.6,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_specific": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 47,
+"subj": "chemistry",
+"score": 1.0,
+"lost_by_reason": {},
+"penalty_for_extra": false
+},
+{
+"id": 48,
+"subj": "chemistry",
+"score": 0.46,
+"lost_by_reason": {
+"wrong_claim": 5.0,
+"not_mentioned": 0.4
+},
+"penalty_for_extra": false
+},
+{
+"id": 49,
+"subj": "biology",
+"score": 0.4,
+"lost_by_reason": {
+"wrong_claim": 6.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 50,
+"subj": "physics",
+"score": 0.7,
+"lost_by_reason": {
+"wrong_claim": 1.0,
+"not_specific": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 52,
+"subj": "physics",
+"score": 0.0,
+"lost_by_reason": {
+"not_specific": 6.0,
+"not_mentioned": 2.5,
+"wrong_claim": 1.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 56,
+"subj": "chemistry",
+"score": 0.95,
+"lost_by_reason": {
+"not_specific": 0.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 57,
+"subj": "chemistry",
+"score": 0.2,
+"lost_by_reason": {
+"not_specific": 8.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 58,
+"subj": "biology",
+"score": 0.2415,
+"lost_by_reason": {
+"wrong_claim": 5.725,
+"not_specific": 1.25,
+"not_mentioned": 0.6
+},
+"penalty_for_extra": false
+},
+{
+"id": 59,
+"subj": "chemistry",
+"score": 0.7,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_specific": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 60,
+"subj": "chemistry",
+"score": 0.1,
+"lost_by_reason": {
+"wrong_claim": 6.0,
+"not_mentioned": 3.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 65,
+"subj": "biology",
+"score": 0.3,
+"lost_by_reason": {
+"wrong_claim": 5.0,
+"not_specific": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 78,
+"subj": "biology",
+"score": 0.85,
+"lost_by_reason": {
+"not_mentioned": 1.0,
+"not_specific": 0.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 79,
+"subj": "chemistry",
+"score": 0.9,
+"lost_by_reason": {
+"not_specific": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 90,
+"subj": "chemistry",
+"score": 0.6,
+"lost_by_reason": {
+"not_specific": 2.5,
+"not_mentioned": 1.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 94,
+"subj": "biology",
+"score": 0.5,
+"lost_by_reason": {
+"not_specific": 3.0,
+"wrong_claim": 1.0,
+"not_mentioned": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 95,
+"subj": "physics",
+"score": 0.75,
+"lost_by_reason": {
+"wrong_claim": 1.0,
+"not_specific": 1.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 96,
+"subj": "biology",
+"score": 0.0,
+"lost_by_reason": {
+"not_mentioned": 6.0,
+"wrong_claim": 4.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 97,
+"subj": "physics",
+"score": 0.1,
+"lost_by_reason": {
+"not_specific": 6.0,
+"wrong_claim": 2.0,
+"not_mentioned": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 99,
+"subj": "physics",
+"score": 0.6,
+"lost_by_reason": {
+"not_specific": 2.0,
+"other": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 106,
+"subj": "biology",
+"score": 0.95,
+"lost_by_reason": {
+"not_specific": 0.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 107,
+"subj": "physics",
+"score": 0.0,
+"lost_by_reason": {
+"not_specific": 6.0,
+"not_mentioned": 2.5,
+"wrong_claim": 1.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 109,
+"subj": "chemistry",
+"score": 0.675,
+"lost_by_reason": {
+"wrong_claim": 2.75,
+"not_specific": 0.5
+},
+"penalty_for_extra": true
+},
+{
+"id": 110,
+"subj": "biology",
+"score": 0.9,
+"lost_by_reason": {
+"not_specific": 0.75
+},
+"penalty_for_extra": false
+},
+{
+"id": 111,
+"subj": "physics",
+"score": 0.6,
+"lost_by_reason": {
+"not_mentioned": 1.0,
+"not_specific": 2.0,
+"wrong_claim": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 112,
+"subj": "physics",
+"score": 0.0375,
+"lost_by_reason": {
+"wrong_claim": 6.625,
+"not_mentioned": 3.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 113,
+"subj": "biology",
+"score": 0.3,
+"lost_by_reason": {
+"wrong_claim": 5.0,
+"not_specific": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 116,
+"subj": "biology",
+"score": 0.4625,
+"lost_by_reason": {
+"not_mentioned": 2.5,
+"not_specific": 2.875
+},
+"penalty_for_extra": false
+},
+{
+"id": 119,
+"subj": "biology",
+"score": 0.1,
+"lost_by_reason": {
+"wrong_claim": 7.0,
+"not_mentioned": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 124,
+"subj": "biology",
+"score": 0.375,
+"lost_by_reason": {
+"not_specific": 5.25,
+"wrong_claim": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 139,
+"subj": "chemistry",
+"score": 0.75,
+"lost_by_reason": {
+"not_specific": 0.5,
+"not_mentioned": 1.0,
+"wrong_claim": 1.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 144,
+"subj": "chemistry",
+"score": 0.95,
+"lost_by_reason": {
+"not_specific": 0.5
+},
+"penalty_for_extra": false
+},
+{
+"id": 147,
+"subj": "biology",
+"score": 0.3,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_specific": 3.0,
+"not_mentioned": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 149,
+"subj": "physics",
+"score": 0.2625,
+"lost_by_reason": {
+"not_specific": 3.375,
+"wrong_claim": 4.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 152,
+"subj": "physics",
+"score": 0.4875,
+"lost_by_reason": {
+"not_specific": 2.75,
+"not_mentioned": 2.125,
+"wrong_claim": 0.25
+},
+"penalty_for_extra": false
+},
+{
+"id": 153,
+"subj": "chemistry",
+"score": 1.0,
+"lost_by_reason": {},
+"penalty_for_extra": false
+},
+{
+"id": 155,
+"subj": "physics",
+"score": 0.6,
+"lost_by_reason": {
+"wrong_claim": 2.0,
+"not_mentioned": 2.0
+},
+"penalty_for_extra": false
+},
+{
+"id": 160,
+"subj": "biology",
+"score": 0.4,
+"lost_by_reason": {
+"not_specific": 3.5,
+"wrong_claim": 1.5,
+"not_mentioned": 1.0
+},
+"penalty_for_extra": false
+}
+]

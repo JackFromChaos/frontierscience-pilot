@@ -1,0 +1,623 @@
+{
+"ember-min": {
+"score": 0.66,
+"cost": "0.201856664",
+"usage": "Usage(input_tokens=78082, output_tokens=101542, cache_read_tokens=116, cache_creation_tokens=0, reasoning_tokens=79066, cost_usd=Decimal('0.201856664'))",
+"cases": {
+"4": {
+"status": "scored",
+"score": 1.0
+},
+"10": {
+"status": "scored",
+"score": 1.0
+},
+"11": {
+"status": "scored",
+"score": 1.0
+},
+"13": {
+"status": "scored",
+"score": 1.0
+},
+"20": {
+"status": "scored",
+"score": 0.0
+},
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"27": {
+"status": "scored",
+"score": 1.0
+},
+"28": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 0.0
+},
+"35": {
+"status": "scored",
+"score": 1.0
+},
+"36": {
+"status": "scored",
+"score": 0.0
+},
+"40": {
+"status": "scored",
+"score": 1.0
+},
+"51": {
+"status": "scored",
+"score": 1.0
+},
+"54": {
+"status": "scored",
+"score": 1.0
+},
+"55": {
+"status": "scored",
+"score": 1.0
+},
+"61": {
+"status": "scored",
+"score": 1.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"63": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 0.0
+},
+"70": {
+"status": "scored",
+"score": 0.0
+},
+"76": {
+"status": "scored",
+"score": 1.0
+},
+"81": {
+"status": "scored",
+"score": 1.0
+},
+"82": {
+"status": "scored",
+"score": 1.0
+},
+"85": {
+"status": "scored",
+"score": 1.0
+},
+"91": {
+"status": "scored",
+"score": 1.0
+},
+"92": {
+"status": "scored",
+"score": 1.0
+},
+"98": {
+"status": "scored",
+"score": 1.0
+},
+"100": {
+"status": "scored",
+"score": 0.0
+},
+"101": {
+"status": "scored",
+"score": 1.0
+},
+"103": {
+"status": "scored",
+"score": 1.0
+},
+"115": {
+"status": "scored",
+"score": 1.0
+},
+"117": {
+"status": "scored",
+"score": 0.0
+},
+"118": {
+"status": "scored",
+"score": 0.0
+},
+"122": {
+"status": "scored",
+"score": 1.0
+},
+"128": {
+"status": "scored",
+"score": 1.0
+},
+"129": {
+"status": "scored",
+"score": 0.0
+},
+"131": {
+"status": "scored",
+"score": 1.0
+},
+"132": {
+"status": "scored",
+"score": 1.0
+},
+"134": {
+"status": "scored",
+"score": 1.0
+},
+"135": {
+"status": "scored",
+"score": 1.0
+},
+"136": {
+"status": "scored",
+"score": 0.0
+},
+"138": {
+"status": "scored",
+"score": 0.0
+},
+"140": {
+"status": "scored",
+"score": 1.0
+},
+"142": {
+"status": "scored",
+"score": 1.0
+},
+"145": {
+"status": "scored",
+"score": 0.0
+},
+"146": {
+"status": "scored",
+"score": 1.0
+},
+"151": {
+"status": "scored",
+"score": 1.0
+},
+"158": {
+"status": "scored",
+"score": 1.0
+},
+"159": {
+"status": "scored",
+"score": 1.0
+}
+}
+},
+"ember-low": {
+"score": 0.76,
+"cost": "0.237452164",
+"usage": "Usage(input_tokens=80810, output_tokens=156222, cache_read_tokens=116, cache_creation_tokens=0, reasoning_tokens=131433, cost_usd=Decimal('0.237452164'))",
+"cases": {
+"4": {
+"status": "scored",
+"score": 1.0
+},
+"10": {
+"status": "scored",
+"score": 1.0
+},
+"11": {
+"status": "scored",
+"score": 1.0
+},
+"13": {
+"status": "scored",
+"score": 1.0
+},
+"20": {
+"status": "scored",
+"score": 1.0
+},
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"27": {
+"status": "scored",
+"score": 1.0
+},
+"28": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 1.0
+},
+"35": {
+"status": "scored",
+"score": 1.0
+},
+"36": {
+"status": "scored",
+"score": 0.0
+},
+"40": {
+"status": "scored",
+"score": 1.0
+},
+"51": {
+"status": "scored",
+"score": 0.0
+},
+"54": {
+"status": "scored",
+"score": 1.0
+},
+"55": {
+"status": "scored",
+"score": 1.0
+},
+"61": {
+"status": "scored",
+"score": 1.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"63": {
+"status": "scored",
+"score": 1.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 1.0
+},
+"70": {
+"status": "scored",
+"score": 0.0
+},
+"76": {
+"status": "scored",
+"score": 1.0
+},
+"81": {
+"status": "scored",
+"score": 1.0
+},
+"82": {
+"status": "scored",
+"score": 0.0
+},
+"85": {
+"status": "scored",
+"score": 1.0
+},
+"91": {
+"status": "scored",
+"score": 1.0
+},
+"92": {
+"status": "scored",
+"score": 1.0
+},
+"98": {
+"status": "scored",
+"score": 1.0
+},
+"100": {
+"status": "scored",
+"score": 1.0
+},
+"101": {
+"status": "scored",
+"score": 1.0
+},
+"103": {
+"status": "scored",
+"score": 1.0
+},
+"115": {
+"status": "scored",
+"score": 1.0
+},
+"117": {
+"status": "scored",
+"score": 0.0
+},
+"118": {
+"status": "scored",
+"score": 0.0
+},
+"122": {
+"status": "scored",
+"score": 0.0
+},
+"128": {
+"status": "scored",
+"score": 1.0
+},
+"129": {
+"status": "scored",
+"score": 1.0
+},
+"131": {
+"status": "scored",
+"score": 1.0
+},
+"132": {
+"status": "scored",
+"score": 1.0
+},
+"134": {
+"status": "scored",
+"score": 1.0
+},
+"135": {
+"status": "scored",
+"score": 1.0
+},
+"136": {
+"status": "scored",
+"score": 1.0
+},
+"138": {
+"status": "scored",
+"score": 0.0
+},
+"140": {
+"status": "scored",
+"score": 1.0
+},
+"142": {
+"status": "scored",
+"score": 1.0
+},
+"145": {
+"status": "scored",
+"score": 1.0
+},
+"146": {
+"status": "scored",
+"score": 1.0
+},
+"151": {
+"status": "scored",
+"score": 1.0
+},
+"158": {
+"status": "scored",
+"score": 1.0
+},
+"159": {
+"status": "scored",
+"score": 1.0
+}
+}
+},
+"qplan>ember-min": {
+"score": 0.68,
+"cost": "0.1742870",
+"usage": "Usage(input_tokens=177232, output_tokens=35106, cache_read_tokens=22500, cache_creation_tokens=0, reasoning_tokens=11678, cost_usd=Decimal('0.1742870'))",
+"cases": {
+"4": {
+"status": "scored",
+"score": 1.0
+},
+"10": {
+"status": "scored",
+"score": 1.0
+},
+"11": {
+"status": "scored",
+"score": 1.0
+},
+"13": {
+"status": "scored",
+"score": 1.0
+},
+"20": {
+"status": "scored",
+"score": 0.0
+},
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"27": {
+"status": "scored",
+"score": 0.0
+},
+"28": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 0.0
+},
+"35": {
+"status": "scored",
+"score": 1.0
+},
+"36": {
+"status": "scored",
+"score": 0.0
+},
+"40": {
+"status": "scored",
+"score": 1.0
+},
+"51": {
+"status": "scored",
+"score": 1.0
+},
+"54": {
+"status": "scored",
+"score": 1.0
+},
+"55": {
+"status": "scored",
+"score": 1.0
+},
+"61": {
+"status": "scored",
+"score": 1.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"63": {
+"status": "scored",
+"score": 1.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "failed",
+"score": null
+},
+"70": {
+"status": "scored",
+"score": 0.0
+},
+"76": {
+"status": "scored",
+"score": 1.0
+},
+"81": {
+"status": "scored",
+"score": 0.0
+},
+"82": {
+"status": "scored",
+"score": 1.0
+},
+"85": {
+"status": "scored",
+"score": 1.0
+},
+"91": {
+"status": "scored",
+"score": 1.0
+},
+"92": {
+"status": "scored",
+"score": 1.0
+},
+"98": {
+"status": "scored",
+"score": 1.0
+},
+"100": {
+"status": "scored",
+"score": 0.0
+},
+"101": {
+"status": "scored",
+"score": 1.0
+},
+"103": {
+"status": "scored",
+"score": 1.0
+},
+"115": {
+"status": "scored",
+"score": 1.0
+},
+"117": {
+"status": "scored",
+"score": 0.0
+},
+"118": {
+"status": "scored",
+"score": 1.0
+},
+"122": {
+"status": "scored",
+"score": 1.0
+},
+"128": {
+"status": "scored",
+"score": 1.0
+},
+"129": {
+"status": "failed",
+"score": null
+},
+"131": {
+"status": "scored",
+"score": 1.0
+},
+"132": {
+"status": "scored",
+"score": 1.0
+},
+"134": {
+"status": "scored",
+"score": 1.0
+},
+"135": {
+"status": "scored",
+"score": 1.0
+},
+"136": {
+"status": "failed",
+"score": null
+},
+"138": {
+"status": "scored",
+"score": 0.0
+},
+"140": {
+"status": "scored",
+"score": 1.0
+},
+"142": {
+"status": "scored",
+"score": 1.0
+},
+"145": {
+"status": "scored",
+"score": 1.0
+},
+"146": {
+"status": "scored",
+"score": 1.0
+},
+"151": {
+"status": "scored",
+"score": 1.0
+},
+"158": {
+"status": "scored",
+"score": 1.0
+},
+"159": {
+"status": "scored",
+"score": 1.0
+}
+}
+}
+}

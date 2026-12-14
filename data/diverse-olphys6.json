@@ -1,0 +1,152 @@
+{
+"alt-same": {
+"score": 0.0,
+"cost": "0.076807884",
+"cases": {
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 0.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 0.0
+},
+"138": {
+"status": "scored",
+"score": 0.0
+}
+}
+},
+"duo-deepseek-v4.1-flash": {
+"score": 0.1667,
+"cost": "0.086568478",
+"cases": {
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 1.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 0.0
+},
+"138": {
+"status": "scored",
+"score": 0.0
+}
+}
+},
+"duo-gpt-6-luna": {
+"score": 0.0,
+"cost": "0.051111816",
+"cases": {
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 0.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 0.0
+},
+"138": {
+"status": "scored",
+"score": 0.0
+}
+}
+},
+"duo-qwen4-35b-a3b": {
+"score": 0.1667,
+"cost": "0.081111670",
+"cases": {
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 1.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "failed",
+"score": null
+},
+"138": {
+"status": "failed",
+"score": null
+}
+}
+},
+"duo-glm-5.3-flash": {
+"score": 0.1667,
+"cost": "0.073109392",
+"cases": {
+"25": {
+"status": "scored",
+"score": 0.0
+},
+"31": {
+"status": "scored",
+"score": 0.0
+},
+"62": {
+"status": "scored",
+"score": 0.0
+},
+"68": {
+"status": "scored",
+"score": 0.0
+},
+"69": {
+"status": "scored",
+"score": 1.0
+},
+"138": {
+"status": "failed",
+"score": null
+}
+}
+}
+}

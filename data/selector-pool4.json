@@ -1,0 +1,6312 @@
+{
+"items": [
+{
+"id": 1,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.4
+],
+[
+"qwen",
+0.55
+],
+[
+"deepseek",
+0.55
+],
+[
+"ember",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 2,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 3,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.3
+],
+[
+"ember",
+0.0
+],
+[
+"qwen",
+0.4
+],
+[
+"deepseek",
+0.1
+]
+],
+"need": true
+},
+{
+"id": 4,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 5,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.3
+],
+[
+"qwen",
+0.3
+],
+[
+"luna",
+0.3
+],
+[
+"ember",
+0.3
+]
+],
+"need": false
+},
+{
+"id": 6,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 7,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.4
+],
+[
+"qwen",
+0.6
+],
+[
+"ember",
+0.7
+],
+[
+"deepseek",
+0.5
+]
+],
+"need": true
+},
+{
+"id": 8,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.2125
+],
+[
+"luna",
+0.225
+],
+[
+"ember",
+0.565
+]
+],
+"need": true
+},
+{
+"id": 9,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.5
+],
+[
+"luna",
+0.5
+],
+[
+"qwen",
+0.75
+],
+[
+"ember",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 10,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 11,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 12,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 13,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 14,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 15,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+0.3
+],
+[
+"luna",
+0.1
+]
+],
+"need": true
+},
+{
+"id": 16,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+0.9
+],
+[
+"luna",
+0.6
+],
+[
+"ember",
+0.9
+],
+[
+"deepseek",
+0.85
+]
+],
+"need": true
+},
+{
+"id": 17,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.475
+],
+[
+"deepseek",
+0.5125
+],
+[
+"qwen",
+0.65
+],
+[
+"ember",
+0.5
+]
+],
+"need": true
+},
+{
+"id": 18,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.8
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+0.35
+]
+],
+"need": true
+},
+{
+"id": 19,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.1775
+],
+[
+"luna",
+0.09
+],
+[
+"deepseek",
+0.0625
+]
+],
+"need": true
+},
+{
+"id": 20,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 21,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 22,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.1
+],
+[
+"deepseek",
+0.1
+],
+[
+"ember",
+0.2
+]
+],
+"need": true
+},
+{
+"id": 23,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 24,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+0.8
+],
+[
+"luna",
+0.625
+],
+[
+"deepseek",
+0.7
+],
+[
+"qwen",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 25,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 26,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.406
+],
+[
+"ember",
+0.76
+],
+[
+"qwen",
+0.746
+]
+],
+"need": true
+},
+{
+"id": 27,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 28,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 29,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 30,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 31,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 32,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.675
+],
+[
+"luna",
+0.525
+],
+[
+"qwen",
+0.775
+]
+],
+"need": true
+},
+{
+"id": 33,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 34,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.3
+],
+[
+"luna",
+0.1
+],
+[
+"qwen",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 35,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 36,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 37,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.225
+],
+[
+"luna",
+0.24
+],
+[
+"deepseek",
+0.305
+]
+],
+"need": true
+},
+{
+"id": 38,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 39,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.3
+],
+[
+"ember",
+0.5
+],
+[
+"deepseek",
+0.6
+],
+[
+"luna",
+0.3
+]
+],
+"need": true
+},
+{
+"id": 40,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 41,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.1
+],
+[
+"qwen",
+0.2
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 42,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 43,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.225
+],
+[
+"ember",
+0.3375
+],
+[
+"luna",
+0.2288
+]
+],
+"need": true
+},
+{
+"id": 44,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 45,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.4
+],
+[
+"ember",
+0.6
+],
+[
+"deepseek",
+0.5
+]
+],
+"need": true
+},
+{
+"id": 46,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 47,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+0.6
+],
+[
+"luna",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 48,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+0.46
+],
+[
+"deepseek",
+0.26
+],
+[
+"luna",
+0.16
+],
+[
+"qwen",
+0.16
+]
+],
+"need": true
+},
+{
+"id": 49,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+0.4
+],
+[
+"ember",
+0.4
+],
+[
+"luna",
+0.2
+],
+[
+"deepseek",
+0.3
+]
+],
+"need": true
+},
+{
+"id": 50,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.7
+],
+[
+"deepseek",
+0.35
+],
+[
+"luna",
+0.7
+]
+],
+"need": true
+},
+{
+"id": 51,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 52,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.025
+]
+],
+"need": true
+},
+{
+"id": 53,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 54,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 55,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 56,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+0.95
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+0.6
+],
+[
+"luna",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 57,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.3
+],
+[
+"ember",
+0.2
+],
+[
+"deepseek",
+0.2
+],
+[
+"luna",
+0.2
+]
+],
+"need": true
+},
+{
+"id": 58,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.2415
+],
+[
+"luna",
+0.2235
+],
+[
+"qwen",
+0.1155
+],
+[
+"deepseek",
+0.2205
+]
+],
+"need": true
+},
+{
+"id": 59,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.1
+],
+[
+"qwen",
+0.4
+],
+[
+"ember",
+0.7
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 60,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.25
+],
+[
+"qwen",
+0.35
+],
+[
+"luna",
+0.1
+],
+[
+"ember",
+0.1
+]
+],
+"need": true
+},
+{
+"id": 61,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 62,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 63,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 64,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 65,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.325
+],
+[
+"deepseek",
+0.516
+],
+[
+"ember",
+0.3
+],
+[
+"qwen",
+0.457
+]
+],
+"need": true
+},
+{
+"id": 66,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 67,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.2
+]
+],
+"need": false
+},
+{
+"id": 68,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 69,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 70,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 71,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 72,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 73,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 74,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 75,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 76,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 77,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 78,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.2
+],
+[
+"deepseek",
+0.45
+],
+[
+"ember",
+0.85
+],
+[
+"qwen",
+0.9
+]
+],
+"need": true
+},
+{
+"id": 79,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+0.9
+],
+[
+"deepseek",
+0.7
+],
+[
+"qwen",
+0.05
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 80,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 81,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 82,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 83,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 84,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 85,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 86,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 87,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 88,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 89,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 90,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.2
+],
+[
+"luna",
+0.6
+],
+[
+"qwen",
+0.1
+],
+[
+"ember",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 91,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 92,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 93,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 94,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+0.45
+],
+[
+"luna",
+0.35
+],
+[
+"qwen",
+0.45
+],
+[
+"ember",
+0.5
+]
+],
+"need": true
+},
+{
+"id": 95,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.35
+],
+[
+"qwen",
+0.8
+],
+[
+"luna",
+0.45
+],
+[
+"ember",
+0.75
+]
+],
+"need": true
+},
+{
+"id": 96,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.1
+],
+[
+"deepseek",
+0.1
+],
+[
+"qwen",
+0.0
+],
+[
+"ember",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 97,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+0.1
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.1
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 98,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 99,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.5
+],
+[
+"ember",
+0.6
+],
+[
+"deepseek",
+0.7
+]
+],
+"need": true
+},
+{
+"id": 100,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 101,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 102,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 103,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 104,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 105,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 106,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+0.825
+],
+[
+"qwen",
+0.825
+],
+[
+"ember",
+0.95
+],
+[
+"luna",
+0.7
+]
+],
+"need": true
+},
+{
+"id": 107,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.025
+]
+],
+"need": true
+},
+{
+"id": 108,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 109,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.45
+],
+[
+"ember",
+0.675
+],
+[
+"deepseek",
+0.375
+],
+[
+"luna",
+0.1
+]
+],
+"need": true
+},
+{
+"id": 110,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+0.55
+],
+[
+"ember",
+0.9
+],
+[
+"luna",
+0.35
+],
+[
+"deepseek",
+0.525
+]
+],
+"need": true
+},
+{
+"id": 111,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.2
+],
+[
+"qwen",
+0.5
+],
+[
+"deepseek",
+0.6
+],
+[
+"ember",
+0.6
+]
+],
+"need": true
+},
+{
+"id": 112,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0375
+],
+[
+"ember",
+0.0375
+]
+],
+"need": false
+},
+{
+"id": 113,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.3
+],
+[
+"deepseek",
+0.2
+],
+[
+"qwen",
+0.3
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 114,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 115,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 116,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+0.25
+],
+[
+"luna",
+0.125
+],
+[
+"qwen",
+0.675
+],
+[
+"ember",
+0.4625
+]
+],
+"need": true
+},
+{
+"id": 117,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 118,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 119,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+0.2
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+0.1
+],
+[
+"deepseek",
+0.3
+]
+],
+"need": true
+},
+{
+"id": 120,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 121,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 122,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 123,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 124,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"ember",
+0.375
+],
+[
+"luna",
+0.125
+],
+[
+"deepseek",
+0.325
+],
+[
+"qwen",
+0.25
+]
+],
+"need": true
+},
+{
+"id": 125,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 126,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 127,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 128,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 129,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 130,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+0.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 131,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 132,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 133,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+0.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 134,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 135,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 136,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 137,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+0.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 138,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.0
+],
+[
+"qwen",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": false
+},
+{
+"id": 139,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.458
+],
+[
+"deepseek",
+0.533
+],
+[
+"qwen",
+0.45
+],
+[
+"ember",
+0.75
+]
+],
+"need": true
+},
+{
+"id": 140,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 141,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 142,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 143,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 144,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.35
+],
+[
+"deepseek",
+0.509
+],
+[
+"ember",
+0.95
+],
+[
+"qwen",
+0.8
+]
+],
+"need": true
+},
+{
+"id": 145,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 146,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 147,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"luna",
+0.1
+],
+[
+"deepseek",
+0.2
+],
+[
+"qwen",
+0.3
+],
+[
+"ember",
+0.3
+]
+],
+"need": true
+},
+{
+"id": 148,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"deepseek",
+0.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 149,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.2625
+],
+[
+"qwen",
+0.2
+],
+[
+"deepseek",
+0.2625
+],
+[
+"luna",
+0.15
+]
+],
+"need": true
+},
+{
+"id": 150,
+"fmt": "olympic",
+"subj": "biology",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"ember",
+0.0
+],
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+0.0
+]
+],
+"need": true
+},
+{
+"id": 151,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 152,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"deepseek",
+0.1363
+],
+[
+"luna",
+0.1375
+],
+[
+"ember",
+0.4875
+]
+],
+"need": true
+},
+{
+"id": 153,
+"fmt": "research",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+0.95
+],
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 154,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"luna",
+0.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": true
+},
+{
+"id": 155,
+"fmt": "research",
+"subj": "physics",
+"opts": [
+[
+"ember",
+0.6
+],
+[
+"deepseek",
+0.4
+],
+[
+"qwen",
+0.2
+],
+[
+"luna",
+0.4
+]
+],
+"need": true
+},
+{
+"id": 156,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 157,
+"fmt": "olympic",
+"subj": "chemistry",
+"opts": [
+[
+"ember",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"luna",
+1.0
+],
+[
+"qwen",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 158,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"luna",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 159,
+"fmt": "olympic",
+"subj": "physics",
+"opts": [
+[
+"luna",
+1.0
+],
+[
+"ember",
+1.0
+],
+[
+"qwen",
+1.0
+],
+[
+"deepseek",
+1.0
+]
+],
+"need": false
+},
+{
+"id": 160,
+"fmt": "research",
+"subj": "biology",
+"opts": [
+[
+"deepseek",
+0.75
+],
+[
+"luna",
+0.275
+],
+[
+"ember",
+0.4
+],
+[
+"qwen",
+0.4
+]
+],
+"need": true
+}
+],
+"calls": [
+{
+"id": 1,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"luna",
+0.4
+],
+"finish": "stop",
+"cost": 0.0014407,
+"in_tok": 11067,
+"out_tok": 668,
+"confidence": 78
+},
+{
+"id": 1,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.6
+],
+"finish": "stop",
+"cost": 0.00531705,
+"in_tok": 11015,
+"out_tok": 18324,
+"confidence": 90
+},
+{
+"id": 3,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.001497,
+"in_tok": 11265,
+"out_tok": 741,
+"confidence": 78
+},
+{
+"id": 3,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.00823548,
+"in_tok": 11309,
+"out_tok": 14330,
+"confidence": 88
+},
+{
+"id": 7,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.5
+],
+"finish": "stop",
+"cost": 0.0022241,
+"in_tok": 18941,
+"out_tok": 660,
+"confidence": 72
+},
+{
+"id": 7,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.5
+],
+"finish": "stop",
+"cost": 0.00683029,
+"in_tok": 19001,
+"out_tok": 4954,
+"confidence": 92
+},
+{
+"id": 8,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.565
+],
+"finish": "stop",
+"cost": 0.0013331,
+"in_tok": 9401,
+"out_tok": 786,
+"confidence": 75
+},
+{
+"id": 8,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.565
+],
+"finish": "stop",
+"cost": 0.0394935,
+"in_tok": 9489,
+"out_tok": 30539,
+"confidence": 95
+},
+{
+"id": 9,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.6
+],
+"finish": "stop",
+"cost": 0.0019302,
+"in_tok": 13207,
+"out_tok": 1219,
+"confidence": 72
+},
+{
+"id": 9,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.6
+],
+"finish": "stop",
+"cost": 0.01330284,
+"in_tok": 13236,
+"out_tok": 24681,
+"confidence": 85
+},
+{
+"id": 15,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.001414108,
+"in_tok": 11989,
+"out_tok": 450,
+"confidence": 72
+},
+{
+"id": 15,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.0085338,
+"in_tok": 12095,
+"out_tok": 14755,
+"confidence": 84
+},
+{
+"id": 16,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.9
+],
+"finish": "stop",
+"cost": 0.001817,
+"in_tok": 13470,
+"out_tok": 940,
+"confidence": 78
+},
+{
+"id": 16,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"luna",
+0.6
+],
+"finish": "stop",
+"cost": 0.004522196,
+"in_tok": 13532,
+"out_tok": 5214,
+"confidence": 88
+},
+{
+"id": 17,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"luna",
+0.475
+],
+"finish": "stop",
+"cost": 0.0028582,
+"in_tok": 23677,
+"out_tok": 981,
+"confidence": 78
+},
+{
+"id": 17,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.5
+],
+"finish": "stop",
+"cost": 0.00972192,
+"in_tok": 23980,
+"out_tok": 14259,
+"confidence": 90
+},
+{
+"id": 18,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.8
+],
+"finish": "stop",
+"cost": 0.001805308,
+"in_tok": 12006,
+"out_tok": 1229,
+"confidence": 72
+},
+{
+"id": 18,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.8
+],
+"finish": "stop",
+"cost": 0.01614765,
+"in_tok": 11943,
+"out_tok": 23927,
+"confidence": 90
+},
+{
+"id": 19,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.09
+],
+"finish": "stop",
+"cost": 0.001697308,
+"in_tok": 15196,
+"out_tok": 375,
+"confidence": 88
+},
+{
+"id": 19,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.09
+],
+"finish": "stop",
+"cost": 0.0216146,
+"in_tok": 15484,
+"out_tok": 25363,
+"confidence": 80
+},
+{
+"id": 20,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0009814,
+"in_tok": 1534,
+"out_tok": 1656,
+"confidence": 90
+},
+{
+"id": 20,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "length",
+"cost": 0.006637,
+"in_tok": 1580,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 22,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.2
+],
+"finish": "stop",
+"cost": 0.0018438,
+"in_tok": 4723,
+"out_tok": 2743,
+"confidence": 65
+},
+{
+"id": 22,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.2
+],
+"finish": "stop",
+"cost": 0.00966308,
+"in_tok": 4852,
+"out_tok": 21390,
+"confidence": 90
+},
+{
+"id": 24,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.8
+],
+"finish": "stop",
+"cost": 0.001948608,
+"in_tok": 16454,
+"out_tok": 626,
+"confidence": 82
+},
+{
+"id": 24,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.8
+],
+"finish": "stop",
+"cost": 0.00635477,
+"in_tok": 16639,
+"out_tok": 9426,
+"confidence": 95
+},
+{
+"id": 26,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"qwen",
+0.746
+],
+"finish": "stop",
+"cost": 0.0015152,
+"in_tok": 12172,
+"out_tok": 596,
+"confidence": 78
+},
+{
+"id": 26,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.76
+],
+"finish": "stop",
+"cost": 0.006612984,
+"in_tok": 12092,
+"out_tok": 12526,
+"confidence": 85
+},
+{
+"id": 27,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "stop",
+"cost": 0.0010138,
+"in_tok": 2098,
+"out_tok": 1608,
+"confidence": null
+},
+{
+"id": 27,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.0034136,
+"in_tok": 2144,
+"out_tok": 15460,
+"confidence": 100
+},
+{
+"id": 29,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.0
+],
+"finish": "stop",
+"cost": 0.0013614,
+"in_tok": 1669,
+"out_tok": 2389,
+"confidence": 55
+},
+{
+"id": 29,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.0
+],
+"finish": "stop",
+"cost": 0.01048365,
+"in_tok": 1711,
+"out_tok": 17045,
+"confidence": 90
+},
+{
+"id": 32,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.675
+],
+"finish": "stop",
+"cost": 0.0016736,
+"in_tok": 13706,
+"out_tok": 606,
+"confidence": 62
+},
+{
+"id": 32,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.675
+],
+"finish": "stop",
+"cost": 0.01220583,
+"in_tok": 13819,
+"out_tok": 14768,
+"confidence": 85
+},
+{
+"id": 34,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.001216608,
+"in_tok": 8219,
+"out_tok": 809,
+"confidence": 78
+},
+{
+"id": 34,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.00531366,
+"in_tok": 8220,
+"out_tok": 7445,
+"confidence": 92
+},
+{
+"id": 36,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.001015308,
+"in_tok": 1476,
+"out_tok": 1755,
+"confidence": 75
+},
+{
+"id": 36,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0025141,
+"in_tok": 1506,
+"out_tok": 11441,
+"confidence": 95
+},
+{
+"id": 37,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.225
+],
+"finish": "stop",
+"cost": 0.0017503,
+"in_tok": 9588,
+"out_tok": 1583,
+"confidence": 62
+},
+{
+"id": 37,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.225
+],
+"finish": "stop",
+"cost": 0.012545144,
+"in_tok": 9848,
+"out_tok": 19218,
+"confidence": 90
+},
+{
+"id": 38,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.0010074,
+"in_tok": 1254,
+"out_tok": 1764,
+"confidence": 62
+},
+{
+"id": 38,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.0165315,
+"in_tok": 1313,
+"out_tok": 13448,
+"confidence": 88
+},
+{
+"id": 39,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.5
+],
+"finish": "stop",
+"cost": 0.001097308,
+"in_tok": 7011,
+"out_tok": 812,
+"confidence": 78
+},
+{
+"id": 39,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.3
+],
+"finish": "stop",
+"cost": 0.00267915,
+"in_tok": 7073,
+"out_tok": 8091,
+"confidence": 94
+},
+{
+"id": 41,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"qwen",
+0.2
+],
+"finish": "stop",
+"cost": 0.002942508,
+"in_tok": 26178,
+"out_tok": 669,
+"confidence": 72
+},
+{
+"id": 41,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"qwen",
+0.2
+],
+"finish": "stop",
+"cost": 0.01400355,
+"in_tok": 26486,
+"out_tok": 8938,
+"confidence": 85
+},
+{
+"id": 43,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.3375
+],
+"finish": "stop",
+"cost": 0.001974408,
+"in_tok": 9912,
+"out_tok": 1986,
+"confidence": 65
+},
+{
+"id": 43,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.2288
+],
+"finish": "stop",
+"cost": 0.024198075,
+"in_tok": 10127,
+"out_tok": 24355,
+"confidence": 92
+},
+{
+"id": 45,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.6
+],
+"finish": "stop",
+"cost": 0.0009637,
+"in_tok": 7757,
+"out_tok": 376,
+"confidence": 88
+},
+{
+"id": 45,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.6
+],
+"finish": "stop",
+"cost": 0.0021831,
+"in_tok": 7826,
+"out_tok": 1682,
+"confidence": 96
+},
+{
+"id": 47,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"luna",
+1.0
+],
+"finish": "stop",
+"cost": 0.001325008,
+"in_tok": 9718,
+"out_tok": 726,
+"confidence": 70
+},
+{
+"id": 47,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00810375,
+"in_tok": 9669,
+"out_tok": 14667,
+"confidence": 90
+},
+{
+"id": 48,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.46
+],
+"finish": "stop",
+"cost": 0.001724508,
+"in_tok": 14953,
+"out_tok": 478,
+"confidence": 82
+},
+{
+"id": 48,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.46
+],
+"finish": "stop",
+"cost": 0.00906975,
+"in_tok": 15122,
+"out_tok": 6297,
+"confidence": 85
+},
+{
+"id": 49,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.3
+],
+"finish": "stop",
+"cost": 0.001747208,
+"in_tok": 14100,
+"out_tok": 694,
+"confidence": 78
+},
+{
+"id": 49,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.3
+],
+"finish": "stop",
+"cost": 0.01881844,
+"in_tok": 14108,
+"out_tok": 22067,
+"confidence": 75
+},
+{
+"id": 50,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.7
+],
+"finish": "stop",
+"cost": 0.0012429,
+"in_tok": 8619,
+"out_tok": 762,
+"confidence": 78
+},
+{
+"id": 50,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.7
+],
+"finish": "stop",
+"cost": 0.01438926,
+"in_tok": 8778,
+"out_tok": 27966,
+"confidence": 85
+},
+{
+"id": 51,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0008025,
+"in_tok": 1675,
+"out_tok": 1270,
+"confidence": 85
+},
+{
+"id": 51,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00565332,
+"in_tok": 1691,
+"out_tok": 11355,
+"confidence": 92
+},
+{
+"id": 52,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.001945408,
+"in_tok": 10447,
+"out_tok": 1821,
+"confidence": 72
+},
+{
+"id": 52,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": null,
+"finish": "length",
+"cost": 0.031174938,
+"in_tok": 10569,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 53,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0005653,
+"in_tok": 1273,
+"out_tok": 876,
+"confidence": 75
+},
+{
+"id": 53,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"luna",
+0.0
+],
+"finish": "stop",
+"cost": 0.00545796,
+"in_tok": 1315,
+"out_tok": 11042,
+"confidence": 85
+},
+{
+"id": 56,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.95
+],
+"finish": "stop",
+"cost": 0.001544,
+"in_tok": 12130,
+"out_tok": 662,
+"confidence": 72
+},
+{
+"id": 56,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.95
+],
+"finish": "stop",
+"cost": 0.0093633,
+"in_tok": 12254,
+"out_tok": 9875,
+"confidence": 95
+},
+{
+"id": 57,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.3
+],
+"finish": "stop",
+"cost": 0.000843108,
+"in_tok": 4419,
+"out_tok": 822,
+"confidence": 70
+},
+{
+"id": 57,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.3
+],
+"finish": "stop",
+"cost": 0.00149856,
+"in_tok": 4456,
+"out_tok": 954,
+"confidence": 98
+},
+{
+"id": 58,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.2415
+],
+"finish": "stop",
+"cost": 0.001674708,
+"in_tok": 12325,
+"out_tok": 904,
+"confidence": 62
+},
+{
+"id": 58,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.2205
+],
+"finish": "stop",
+"cost": 0.015419213,
+"in_tok": 12371,
+"out_tok": 23575,
+"confidence": 80
+},
+{
+"id": 59,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.4
+],
+"finish": "stop",
+"cost": 0.0016526,
+"in_tok": 12901,
+"out_tok": 725,
+"confidence": 85
+},
+{
+"id": 59,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.7
+],
+"finish": "stop",
+"cost": 0.009730568,
+"in_tok": 12959,
+"out_tok": 12777,
+"confidence": 95
+},
+{
+"id": 60,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.1
+],
+"finish": "stop",
+"cost": 0.0019012,
+"in_tok": 15772,
+"out_tok": 648,
+"confidence": 87
+},
+{
+"id": 60,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.1
+],
+"finish": "stop",
+"cost": 0.00843516,
+"in_tok": 16041,
+"out_tok": 13563,
+"confidence": 92
+},
+{
+"id": 64,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.0006188,
+"in_tok": 1213,
+"out_tok": 995,
+"confidence": 75
+},
+{
+"id": 64,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.00222665,
+"in_tok": 1235,
+"out_tok": 10207,
+"confidence": 85
+},
+{
+"id": 65,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"luna",
+0.325
+],
+"finish": "stop",
+"cost": 0.0016959,
+"in_tok": 12324,
+"out_tok": 927,
+"confidence": 60
+},
+{
+"id": 65,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.516
+],
+"finish": "stop",
+"cost": 0.008815692,
+"in_tok": 12245,
+"out_tok": 11635,
+"confidence": 85
+},
+{
+"id": 70,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "stop",
+"cost": 0.0012319,
+"in_tok": 2239,
+"out_tok": 2016,
+"confidence": null
+},
+{
+"id": 70,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"luna",
+1.0
+],
+"finish": "stop",
+"cost": 0.00743946,
+"in_tok": 2310,
+"out_tok": 16943,
+"confidence": 95
+},
+{
+"id": 71,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0006059,
+"in_tok": 1899,
+"out_tok": 832,
+"confidence": 95
+},
+{
+"id": 71,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.0032849,
+"in_tok": 1958,
+"out_tok": 14956,
+"confidence": 88
+},
+{
+"id": 77,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.0008808,
+"in_tok": 1238,
+"out_tok": 1514,
+"confidence": 65
+},
+{
+"id": 77,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.0138599,
+"in_tok": 1256,
+"out_tok": 19441,
+"confidence": 85
+},
+{
+"id": 78,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.85
+],
+"finish": "stop",
+"cost": 0.0014963,
+"in_tok": 11893,
+"out_tok": 614,
+"confidence": 78
+},
+{
+"id": 78,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.85
+],
+"finish": "stop",
+"cost": 0.0078495,
+"in_tok": 11806,
+"out_tok": 10131,
+"confidence": 92
+},
+{
+"id": 79,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.9
+],
+"finish": "stop",
+"cost": 0.0012324,
+"in_tok": 9704,
+"out_tok": 524,
+"confidence": 90
+},
+{
+"id": 79,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.9
+],
+"finish": "stop",
+"cost": 0.00661584,
+"in_tok": 9898,
+"out_tok": 7202,
+"confidence": 95
+},
+{
+"id": 81,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0005982,
+"in_tok": 1867,
+"out_tok": 823,
+"confidence": 85
+},
+{
+"id": 81,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00512214,
+"in_tok": 1923,
+"out_tok": 6052,
+"confidence": 90
+},
+{
+"id": 83,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000802208,
+"in_tok": 1460,
+"out_tok": 1332,
+"confidence": 85
+},
+{
+"id": 83,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.0121803,
+"in_tok": 1513,
+"out_tok": 9772,
+"confidence": 90
+},
+{
+"id": 87,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"luna",
+1.0
+],
+"finish": "stop",
+"cost": 0.001033,
+"in_tok": 1260,
+"out_tok": 1814,
+"confidence": 70
+},
+{
+"id": 87,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.00497252,
+"in_tok": 1294,
+"out_tok": 11408,
+"confidence": 95
+},
+{
+"id": 90,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.2
+],
+"finish": "stop",
+"cost": 0.001261008,
+"in_tok": 8278,
+"out_tok": 886,
+"confidence": 85
+},
+{
+"id": 90,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.2
+],
+"finish": "stop",
+"cost": 0.02350845,
+"in_tok": 8222,
+"out_tok": 24065,
+"confidence": 88
+},
+{
+"id": 93,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.0004889,
+"in_tok": 984,
+"out_tok": 781,
+"confidence": 95
+},
+{
+"id": 93,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+0.0
+],
+"finish": "stop",
+"cost": 0.00300871,
+"in_tok": 1029,
+"out_tok": 4328,
+"confidence": 100
+},
+{
+"id": 94,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.45
+],
+"finish": "stop",
+"cost": 0.00126,
+"in_tok": 8910,
+"out_tok": 738,
+"confidence": 72
+},
+{
+"id": 94,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.45
+],
+"finish": "stop",
+"cost": 0.003455081,
+"in_tok": 8927,
+"out_tok": 4226,
+"confidence": 88
+},
+{
+"id": 95,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.75
+],
+"finish": "stop",
+"cost": 0.0026757,
+"in_tok": 20057,
+"out_tok": 1340,
+"confidence": 65
+},
+{
+"id": 95,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"deepseek",
+0.35
+],
+"finish": "stop",
+"cost": 0.013713809,
+"in_tok": 20303,
+"out_tok": 19371,
+"confidence": 82
+},
+{
+"id": 96,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.0019997,
+"in_tok": 13457,
+"out_tok": 1308,
+"confidence": 65
+},
+{
+"id": 96,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"luna",
+0.1
+],
+"finish": "stop",
+"cost": 0.009499542,
+"in_tok": 13632,
+"out_tok": 12428,
+"confidence": 85
+},
+{
+"id": 97,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.0
+],
+"finish": "stop",
+"cost": 0.0015487,
+"in_tok": 10967,
+"out_tok": 904,
+"confidence": 75
+},
+{
+"id": 97,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.1
+],
+"finish": "stop",
+"cost": 0.011975664,
+"in_tok": 11088,
+"out_tok": 18056,
+"confidence": 90
+},
+{
+"id": 98,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "stop",
+"cost": 0.0007744,
+"in_tok": 1034,
+"out_tok": 1342,
+"confidence": null
+},
+{
+"id": 98,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00666022,
+"in_tok": 1061,
+"out_tok": 15504,
+"confidence": 95
+},
+{
+"id": 99,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.5
+],
+"finish": "stop",
+"cost": 0.0014665,
+"in_tok": 11360,
+"out_tok": 661,
+"confidence": 72
+},
+{
+"id": 99,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.5
+],
+"finish": "stop",
+"cost": 0.0056233,
+"in_tok": 11474,
+"out_tok": 4755,
+"confidence": 97
+},
+{
+"id": 102,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000960008,
+"in_tok": 1238,
+"out_tok": 1692,
+"confidence": 75
+},
+{
+"id": 102,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": null,
+"finish": "length",
+"cost": 0.02137311,
+"in_tok": 1298,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 105,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.000486208,
+"in_tok": 790,
+"out_tok": 834,
+"confidence": 92
+},
+{
+"id": 105,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00303559,
+"in_tok": 821,
+"out_tok": 6136,
+"confidence": 100
+},
+{
+"id": 106,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"qwen",
+0.825
+],
+"finish": "stop",
+"cost": 0.0016699,
+"in_tok": 14474,
+"out_tok": 445,
+"confidence": 88
+},
+{
+"id": 106,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"qwen",
+0.825
+],
+"finish": "stop",
+"cost": 0.006964842,
+"in_tok": 14610,
+"out_tok": 7959,
+"confidence": 85
+},
+{
+"id": 107,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.0
+],
+"finish": "stop",
+"cost": 0.001512908,
+"in_tok": 10447,
+"out_tok": 956,
+"confidence": 78
+},
+{
+"id": 107,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.025
+],
+"finish": "stop",
+"cost": 0.016028329,
+"in_tok": 10543,
+"out_tok": 24904,
+"confidence": 92
+},
+{
+"id": 109,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.675
+],
+"finish": "stop",
+"cost": 0.001662,
+"in_tok": 10925,
+"out_tok": 1139,
+"confidence": 78
+},
+{
+"id": 109,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"luna",
+0.1
+],
+"finish": "stop",
+"cost": 0.02141732,
+"in_tok": 11102,
+"out_tok": 27458,
+"confidence": 88
+},
+{
+"id": 110,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.9
+],
+"finish": "stop",
+"cost": 0.0017526,
+"in_tok": 12611,
+"out_tok": 983,
+"confidence": 78
+},
+{
+"id": 110,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.9
+],
+"finish": "stop",
+"cost": 0.0162381,
+"in_tok": 12603,
+"out_tok": 19031,
+"confidence": 85
+},
+{
+"id": 111,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.2
+],
+"finish": "stop",
+"cost": 0.002618808,
+"in_tok": 24066,
+"out_tok": 444,
+"confidence": 78
+},
+{
+"id": 111,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.2
+],
+"finish": "stop",
+"cost": 0.007656345,
+"in_tok": 24547,
+"out_tok": 4348,
+"confidence": 88
+},
+{
+"id": 113,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.001461508,
+"in_tok": 11213,
+"out_tok": 700,
+"confidence": 72
+},
+{
+"id": 113,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.00326387,
+"in_tok": 11209,
+"out_tok": 4231,
+"confidence": 91
+},
+{
+"id": 116,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"luna",
+0.125
+],
+"finish": "stop",
+"cost": 0.000917708,
+"in_tok": 7420,
+"out_tok": 371,
+"confidence": 88
+},
+{
+"id": 116,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.4625
+],
+"finish": "stop",
+"cost": 0.004918014,
+"in_tok": 7367,
+"out_tok": 9487,
+"confidence": 90
+},
+{
+"id": 117,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.001133808,
+"in_tok": 2401,
+"out_tok": 1807,
+"confidence": 75
+},
+{
+"id": 117,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"deepseek",
+0.0
+],
+"finish": "stop",
+"cost": 0.00457996,
+"in_tok": 2432,
+"out_tok": 10094,
+"confidence": 95
+},
+{
+"id": 118,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0005985,
+"in_tok": 2660,
+"out_tok": 665,
+"confidence": 95
+},
+{
+"id": 118,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00683298,
+"in_tok": 2694,
+"out_tok": 9948,
+"confidence": 97
+},
+{
+"id": 119,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.1
+],
+"finish": "stop",
+"cost": 0.0022564,
+"in_tok": 15479,
+"out_tok": 1417,
+"confidence": 72
+},
+{
+"id": 119,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"deepseek",
+0.3
+],
+"finish": "stop",
+"cost": 0.0273846,
+"in_tok": 15462,
+"out_tok": 18955,
+"confidence": 90
+},
+{
+"id": 122,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0010635,
+"in_tok": 1865,
+"out_tok": 1754,
+"confidence": 90
+},
+{
+"id": 122,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.01207284,
+"in_tok": 1923,
+"out_tok": 24671,
+"confidence": 90
+},
+{
+"id": 123,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0005841,
+"in_tok": 1261,
+"out_tok": 916,
+"confidence": 90
+},
+{
+"id": 123,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.00258185,
+"in_tok": 1351,
+"out_tok": 11896,
+"confidence": 85
+},
+{
+"id": 124,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.375
+],
+"finish": "stop",
+"cost": 0.0022042,
+"in_tok": 19002,
+"out_tok": 608,
+"confidence": 78
+},
+{
+"id": 124,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.375
+],
+"finish": "stop",
+"cost": 0.01195362,
+"in_tok": 19131,
+"out_tok": 12597,
+"confidence": 85
+},
+{
+"id": 126,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.000496708,
+"in_tok": 1900,
+"out_tok": 633,
+"confidence": 85
+},
+{
+"id": 126,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"deepseek",
+1.0
+],
+"finish": "stop",
+"cost": 0.00468045,
+"in_tok": 1862,
+"out_tok": 4735,
+"confidence": 95
+},
+{
+"id": 129,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "stop",
+"cost": 0.001042308,
+"in_tok": 2136,
+"out_tok": 1677,
+"confidence": null
+},
+{
+"id": 129,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "length",
+"cost": 0.02061885,
+"in_tok": 2185,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 130,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0015559,
+"in_tok": 1819,
+"out_tok": 2748,
+"confidence": 95
+},
+{
+"id": 130,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": null,
+"finish": "length",
+"cost": 0.015450504,
+"in_tok": 1892,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 131,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0004936,
+"in_tok": 2571,
+"out_tok": 473,
+"confidence": 95
+},
+{
+"id": 131,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.000964784,
+"in_tok": 2664,
+"out_tok": 1741,
+"confidence": 100
+},
+{
+"id": 133,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0009388,
+"in_tok": 878,
+"out_tok": 1702,
+"confidence": 85
+},
+{
+"id": 133,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0069204,
+"in_tok": 922,
+"out_tok": 14187,
+"confidence": 95
+},
+{
+"id": 136,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "physics",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.001467208,
+"in_tok": 1840,
+"out_tok": 2586,
+"confidence": 90
+},
+{
+"id": 136,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "physics",
+"pick": null,
+"finish": "length",
+"cost": 0.01370502,
+"in_tok": 1893,
+"out_tok": 32000,
+"confidence": null
+},
+{
+"id": 137,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000417608,
+"in_tok": 1519,
+"out_tok": 551,
+"confidence": 95
+},
+{
+"id": 137,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000686764,
+"in_tok": 1558,
+"out_tok": 1277,
+"confidence": 100
+},
+{
+"id": 139,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.75
+],
+"finish": "stop",
+"cost": 0.0011329,
+"in_tok": 9004,
+"out_tok": 465,
+"confidence": 85
+},
+{
+"id": 139,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.533
+],
+"finish": "stop",
+"cost": 0.021873663,
+"in_tok": 9050,
+"out_tok": 22045,
+"confidence": 90
+},
+{
+"id": 144,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.95
+],
+"finish": "stop",
+"cost": 0.001880108,
+"in_tok": 15189,
+"out_tok": 742,
+"confidence": 75
+},
+{
+"id": 144,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"ember",
+0.95
+],
+"finish": "stop",
+"cost": 0.00922995,
+"in_tok": 15274,
+"out_tok": 9472,
+"confidence": 88
+},
+{
+"id": 147,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.0016956,
+"in_tok": 14206,
+"out_tok": 550,
+"confidence": 78
+},
+{
+"id": 147,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.3
+],
+"finish": "stop",
+"cost": 0.0132063,
+"in_tok": 14377,
+"out_tok": 7411,
+"confidence": 85
+},
+{
+"id": 148,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000607808,
+"in_tok": 1201,
+"out_tok": 995,
+"confidence": 92
+},
+{
+"id": 148,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.00381444,
+"in_tok": 1238,
+"out_tok": 5642,
+"confidence": 95
+},
+{
+"id": 149,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.2625
+],
+"finish": "stop",
+"cost": 0.0022956,
+"in_tok": 17716,
+"out_tok": 1048,
+"confidence": 70
+},
+{
+"id": 149,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.2625
+],
+"finish": "stop",
+"cost": 0.00884996,
+"in_tok": 17720,
+"out_tok": 11708,
+"confidence": 90
+},
+{
+"id": 150,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.0007595,
+"in_tok": 1285,
+"out_tok": 1262,
+"confidence": 65
+},
+{
+"id": 150,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "biology",
+"pick": [
+"qwen",
+1.0
+],
+"finish": "stop",
+"cost": 0.006261955,
+"in_tok": 1285,
+"out_tok": 10216,
+"confidence": 88
+},
+{
+"id": 152,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.4875
+],
+"finish": "stop",
+"cost": 0.00146,
+"in_tok": 12765,
+"out_tok": 367,
+"confidence": 88
+},
+{
+"id": 152,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"ember",
+0.4875
+],
+"finish": "stop",
+"cost": 0.026346375,
+"in_tok": 13003,
+"out_tok": 26023,
+"confidence": 80
+},
+{
+"id": 153,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.95
+],
+"finish": "stop",
+"cost": 0.001009408,
+"in_tok": 5502,
+"out_tok": 938,
+"confidence": 75
+},
+{
+"id": 153,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "chemistry",
+"pick": [
+"deepseek",
+0.95
+],
+"finish": "stop",
+"cost": 0.0022471,
+"in_tok": 5510,
+"out_tok": 7103,
+"confidence": 86
+},
+{
+"id": 154,
+"arm": "ember-low",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.000406408,
+"in_tok": 957,
+"out_tok": 641,
+"confidence": 90
+},
+{
+"id": 154,
+"arm": "deepseek",
+"fmt": "olympic",
+"subj": "chemistry",
+"pick": [
+"ember",
+1.0
+],
+"finish": "stop",
+"cost": 0.0035742,
+"in_tok": 1008,
+"out_tok": 8174,
+"confidence": 100
+},
+{
+"id": 155,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.4
+],
+"finish": "stop",
+"cost": 0.0028538,
+"in_tok": 9523,
+"out_tok": 3803,
+"confidence": 55
+},
+{
+"id": 155,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "physics",
+"pick": [
+"luna",
+0.4
+],
+"finish": "stop",
+"cost": 0.0319203,
+"in_tok": 9641,
+"out_tok": 24190,
+"confidence": 78
+},
+{
+"id": 160,
+"arm": "ember-low",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.4
+],
+"finish": "stop",
+"cost": 0.0021696,
+"in_tok": 18501,
+"out_tok": 639,
+"confidence": 78
+},
+{
+"id": 160,
+"arm": "deepseek",
+"fmt": "research",
+"subj": "biology",
+"pick": [
+"ember",
+0.4
+],
+"finish": "stop",
+"cost": 0.00959538,
+"in_tok": 18556,
+"out_tok": 9056,
+"confidence": 95
+}
+]
+}

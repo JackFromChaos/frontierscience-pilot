@@ -1,0 +1,40 @@
+[
+ {
+  "file": "sweep-argon-never18.json",
+  "route": "openrouter/google/gemini-4-argon",
+  "params": {
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": false,
+  "cases": "21,23,25,29,31,38,46,53,62,64,68,71,75,77,80,84,100,138",
+  "score": 0.2222,
+  "coverage": 0.8889,
+  "cost_usd": "0.5802775"
+ },
+ {
+  "file": "sweep-ember-high.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "reasoning.effort": "high",
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6531,
+  "coverage": 0.9875,
+  "cost_usd": "2.6533374"
+ },
+ {
+  "file": "sweep-ember-low.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "reasoning.effort": "low",
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6137,
+  "coverage": 0.9938,
+  "cost_usd": "2.4181194"
+ }
+]
