@@ -62,6 +62,19 @@
   "cost_usd": "3.1239479"
  },
  {
+  "file": "sweep-ember-medium-r2.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "reasoning.effort": "medium",
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6348,
+  "coverage": 1.0,
+  "cost_usd": "2.4428124"
+ },
+ {
   "file": "sweep-ember-medium.json",
   "route": "openrouter/meta/muse-ember",
   "params": {
