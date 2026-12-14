@@ -61,5 +61,18 @@
   "score": 0.6468,
   "coverage": 1.0,
   "cost_usd": "2.5364534"
+ },
+ {
+  "file": "sweep-ember-xhigh.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "reasoning.effort": "xhigh",
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6285,
+  "coverage": 0.9812,
+  "cost_usd": "2.8653019"
  }
 ]
