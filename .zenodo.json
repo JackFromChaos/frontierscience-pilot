@@ -1,0 +1,11 @@
+{
+  "title": "FrontierScience pilot on the ScreamingFace toolkit: single-model baselines, a noise floor, and compositions that did not beat it",
+  "upload_type": "software",
+  "description": "<p>A two-day local pilot on the FrontierScience benchmark (160 cases) with the ScreamingFace toolkit. Contents: single-model baselines for seven models, including repeat runs of Muse Ember at five reasoning-effort levels; a measured noise floor (run-to-run spread of the same configuration and repeat judge calls); ten model compositions with controls, none of which beat that floor; recipes with all prompts; per-case scores for every run. Problem statements, reference answers and model answers are not included.</p><p>Main observations: Muse Ember at medium reasoning effort scores 0.641 on average over two runs for about $2.5 per run; three runs at default effort range from 0.636 to 0.660; merging four different models and merging four samples of one model give the same score on the research cases; the judge gives different grades to answers with the same final result.</p><p>All results are local and were not verified by the public leaderboard.</p>",
+  "creators": [
+    {"name": "Vynohradskyi, Denys", "affiliation": "Kernel Dreams"}
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["LLM evaluation", "model routing", "ensembles", "FrontierScience", "ScreamingFace", "benchmark noise", "negative results"],
+  "access_right": "open"
+}

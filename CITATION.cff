@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data or these recipes, please cite it as below."
+title: "FrontierScience pilot on the ScreamingFace toolkit: single-model baselines, a noise floor, and compositions that did not beat it"
+type: software
+authors:
+  - family-names: Vynohradskyi
+    given-names: Denys
+    affiliation: Kernel Dreams
+date-released: 2026-12-14
+license: Apache-2.0
+repository-code: "https://github.com/JackFromChaos/frontierscience-pilot"
+keywords:
+  - LLM evaluation
+  - model routing
+  - ensembles
+  - FrontierScience
+  - benchmark noise
