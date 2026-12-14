@@ -8,6 +8,7 @@ authors:
     affiliation: Kernel Dreams
 date-released: 2026-12-14
 license: Apache-2.0
+doi: 10.5281/zenodo.25213739
 repository-code: "https://github.com/JackFromChaos/frontierscience-pilot"
 keywords:
   - LLM evaluation

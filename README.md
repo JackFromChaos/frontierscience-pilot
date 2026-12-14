@@ -1,5 +1,7 @@
 # FrontierScience pilot on the ScreamingFace toolkit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25213739.svg)](https://doi.org/10.5281/zenodo.25213739)
+
 A two-day local pilot: single-model baselines, a noise floor, and a set of compositions that did not beat that floor.
 
 - Toolkit: ScreamingFace, commit `72e4c53`, local engine, own OpenRouter key.
