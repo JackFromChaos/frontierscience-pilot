@@ -36,5 +36,30 @@
   "score": 0.6137,
   "coverage": 0.9938,
   "cost_usd": "2.4181194"
+ },
+ {
+  "file": "sweep-ember-max-r3.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6358,
+  "coverage": 0.9625,
+  "cost_usd": "3.228779840"
+ },
+ {
+  "file": "sweep-ember-medium.json",
+  "route": "openrouter/meta/muse-ember",
+  "params": {
+   "reasoning.effort": "medium",
+   "max_tokens": 64000
+  },
+  "fresh_no_cache": true,
+  "cases": "all",
+  "score": 0.6468,
+  "coverage": 1.0,
+  "cost_usd": "2.5364534"
  }
 ]
