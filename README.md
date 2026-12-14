@@ -18,6 +18,7 @@ Default prompt of the toolkit. Cost includes the judge.
 |---|---|---|---|---|
 | `meta/muse-ember` | max_tokens 64000, default effort (max) | 0.660 | 3.01 | 3 |
 | `meta/muse-ember` | same configuration, second run, no cache | 0.636 | 3.23 | 6 |
+| `meta/muse-ember` | same configuration, third run, no cache | 0.640 | 3.12 | 3 |
 | `meta/muse-ember` | max_tokens 64000, effort high, no cache | 0.653 | 2.65 | 2 |
 | `meta/muse-ember` | max_tokens 64000, effort medium, no cache | 0.647 | 2.54 | 0 |
 | `meta/muse-ember` | max_tokens 64000, effort xhigh, no cache | 0.629 | 2.87 | 3 |
@@ -30,14 +31,14 @@ Default prompt of the toolkit. Cost includes the judge.
 
 Notes:
 
-- Muse Ember at default effort: two runs, 0.660 and 0.636, mean 0.648. Effort levels medium, high, xhigh and max are within that spread of each other.
+- Muse Ember at default effort: three runs, 0.660, 0.636 and 0.640, mean 0.645. Across the three, 65 olympiad cases are correct every time, 20 change outcome, 15 are never solved. Effort levels medium, high, xhigh and max are within that spread of each other.
 - The judge costs $1.5–1.9 per full run whatever the model; about 85% of that is the 60 research cases. For Muse Ember the judge is 63% of the run cost.
 - The DeepSeek run took 39 answers from the gateway cache at $0; a cold run would cost about $2.85. The board lists the same model at 0.581 for $3.84. The score matches, the cost does not, and I could not explain the rest of the gap.
 - Board entries for comparison (14 Dec 2026): `gemini-3-flash` 0.539 at $2.25, `deepseek-v4.1-flash` 0.581 at $3.84, `gemini-4-argon` 0.689 at $9.45, best fusion 0.732 at $181.
 
 ## Noise floor
 
-Two runs of the identical configuration (max_tokens 64000, default effort) scored 0.660 and 0.636.
+Three runs of the identical configuration (max_tokens 64000, default effort) scored 0.660, 0.636 and 0.640.
 
 Two runs of Muse Ember with max_tokens 32000 and 64000:
 
