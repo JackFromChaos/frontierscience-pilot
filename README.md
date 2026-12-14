@@ -64,6 +64,8 @@ A paired comparison on this benchmark resolves about 6 points on the olympiad ha
 | Merge of four samples of Ember (control) | 60 research | 0.499 | 0.476 (Ember alone) |
 | Ember rewrites its own answer with the merge prompt (control) | 60 research | 0.462 | 0.476 |
 
+The verifiers gave an explicit `wrong` verdict 7 times in 513 checks (6 distinct cases); all 7 were on answers the judge also graded wrong. In three of those cases the verifier itself did not solve the problem.
+
 The last three rows are the same experiment with its controls: merging four different models and merging four samples of one model give the same result, and the merge prompt alone gives nothing.
 
 ## Observations about the benchmark and the engine
@@ -82,7 +84,7 @@ The last three rows are the same experiment with its controls: merging four diff
 
 - `recipes/` — the compositions as ScreamingFace recipes, with all prompts.
 - `scripts/` — runners and the probes that go straight to OpenRouter (verifier, selector, judge repeat).
-- `data/` — scores per case for every run, judge repeat probe, cost accounting, verifier confidences, a snapshot of the public board.
+- `data/` — scores per case for every run (`per-case-scores.json`, `sweep-per-case.json`), judge repeat probe, cost accounting, verifier confidences, a snapshot of the public board.
 
 Problem statements, reference answers, model answers and judge explanations are not included, so that the test set is not republished. Comments in the code are in Russian.
 
